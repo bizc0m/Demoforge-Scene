@@ -1,0 +1,96 @@
+{
+  "scope": "N1: test harness only; product entry points and assertions unchanged",
+  "node": "v22.22.3",
+  "tests": [
+    {
+      "case": "assigned-path-run-1",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "returncode": 0,
+      "stdout": "\n> demoforge-scene@0.1.0 test\n> node tests/smoke.mjs\n\nSmoke OK: 4 pages\n",
+      "stderr": ""
+    },
+    {
+      "case": "assigned-path-run-2",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "returncode": 0,
+      "stdout": "\n> demoforge-scene@0.1.0 test\n> node tests/smoke.mjs\n\nSmoke OK: 4 pages\n",
+      "stderr": ""
+    },
+    {
+      "case": "assigned-path-run-3",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "returncode": 0,
+      "stdout": "\n> demoforge-scene@0.1.0 test\n> node tests/smoke.mjs\n\nSmoke OK: 4 pages\n",
+      "stderr": ""
+    },
+    {
+      "case": "plain",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "returncode": 0,
+      "stdout": "\n> demoforge-scene@0.1.0 test\n> node tests/smoke.mjs\n\nSmoke OK: 4 pages\n",
+      "stderr": ""
+    },
+    {
+      "case": "with space",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "returncode": 0,
+      "stdout": "\n> demoforge-scene@0.1.0 test\n> node tests/smoke.mjs\n\nSmoke OK: 4 pages\n",
+      "stderr": ""
+    },
+    {
+      "case": "référence",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "returncode": 0,
+      "stdout": "\n> demoforge-scene@0.1.0 test\n> node tests/smoke.mjs\n\nSmoke OK: 4 pages\n",
+      "stderr": ""
+    },
+    {
+      "case": "édition #1 50%",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "returncode": 0,
+      "stdout": "\n> demoforge-scene@0.1.0 test\n> node tests/smoke.mjs\n\nSmoke OK: 4 pages\n",
+      "stderr": ""
+    }
+  ],
+  "passed_runs": 7,
+  "pages_per_run": 4,
+  "source_reference": "3482ba4e55fd75020f3cb666e49e81a5d4ecf8de",
+  "changed_reference_files": [
+    "README.md",
+    "tests/smoke.mjs"
+  ],
+  "application_bytes_unchanged": true,
+  "preexisting_staged_files_preserved": true,
+  "screenshots": "N/A: no UI, CSS, DOM or application source change; functional HTTP checks executed instead",
+  "dependency": "Node built-in node:url; no dependency added",
+  "research": {
+    "KM": "Local KM search-v2.html searched for fileURLToPath, node:url and percent encoding; no direct reusable entry found.",
+    "reddit": "https://www.reddit.com/r/node/comments/1kus0s7",
+    "primary": [
+      "https://nodejs.org/api/url.html#urlfileurltopathurl-options",
+      "https://github.com/nodejs/node/blob/main/doc/api/url.md"
+    ]
+  },
+  "verdict": "VALIDÉ for this path conversion fix only; overall pilot remains NON VALIDÉ"
+}
