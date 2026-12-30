@@ -52,3 +52,11 @@ The smoke test starts a local static server and verifies that the hub, tool page
 - Project state is stored in browser `localStorage`.
 - Imported media can increase exported HTML size.
 - The current runtimes are intentionally kept as standalone HTML files.
+
+## Guide des interfaces
+
+Les trois cartes de la page d’accueil distinguent la scène, le mouvement ANSI et les shaders.
+
+![Choisir un studio](docs/screenshots/accueil/choisir-un-studio-0eb547.png)
+
+[Consulter le guide · 1 vue](docs/guide-interfaces.md)
